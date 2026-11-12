@@ -1934,5 +1934,33 @@
   {
     "path": "assets/news/apple-tv-them-phien-dich-ngon-ngu-ky-hieu/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/11/Apple-TV-ASL-Sign-Language-interpretation.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/nvidia-hoi-dong-quan-tri-chuan-bi-phe-truat-jensen-huang/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/Jensen-Huang.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/openai-doanh-thu-quy-vuot-10-ty-usd/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/05/openAI-spiral-rose.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/anthropic-chot-gia-ipo-1404-nghin-ty-usd/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2278736523.jpeg?resize=1200,798"
+  },
+  {
+    "path": "assets/news/fractile-goi-720-trieu-usd-chip-ai/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2183896789.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/adobe-max-2026-ai-agent-photoshop-firefly-builder/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/FF-AIA-PlanMode-No-Logo-4.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/meta-santosh-janardhan-roi-ghe-ha-tang/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/06/Meta-image.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/google-tpu-8tx-tpu-8i-max/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/09/GettyImages-1484622878.jpeg?resize=1200,800"
   }
 ]
