@@ -1962,5 +1962,29 @@
   {
     "path": "assets/news/google-tpu-8tx-tpu-8i-max/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2024/09/GettyImages-1484622878.jpeg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/jensen-huang-tu-chuc-colette-kress-ceo-tam-thoi/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/03/GettyImages-2205210966.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/united-airlines-chan-ai-agent-dat-ve/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/united-airlines-2231866642.jpg?resize=1200,801"
+  },
+  {
+    "path": "assets/news/nebius-40-ty-usd-neocloud-tra-truoc/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2300447831.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/muse-goi-dien-cho-doanh-nghiep-tra-phi/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
+  },
+  {
+    "path": "assets/news/whoop-humans-mang-xa-hoi-suc-khoe/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/03/Screenshot-2026-03-31-at-8.39.34-AM.png?resize=1200,692"
+  },
+  {
+    "path": "assets/news/databricks-genie-agent-noi-that-voi-ceo/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2021/04/Ali_Ghodsi.jpg?resize=1200,1200"
   }
 ]
