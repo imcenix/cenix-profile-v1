@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PortfolioModals from '../../components/PortfolioModals.astro';
+import { caseStudyFile } from '../../utils/caseStudy';
 import { sortByManualOrder } from '../../utils/sortContent';
 
 const projects = (await getCollection('portfolio'))
@@ -55,12 +56,15 @@ const categories = Array.from(new Set(projects.map((p) => p.data.category))).sor
             {projects.map((p) => {
               const folder = folderSlug(p.id);
               const thumbnailUrl = `/portfolio/${folder}/${p.data.thumbnail}`;
+              const hasCase = !!caseStudyFile(folder);
+              const Card = hasCase ? 'a' : 'button';
               return (
-                <button
-                  type="button"
+                <Card
+                  {...(hasCase
+                    ? { href: `/portfolio/${p.data.slug}/` }
+                    : { type: 'button', 'data-modal': `portfolio-${p.data.slug}` })}
                   class="portfolio-card portfolio-card--tile"
                   data-category={p.data.category}
-                  data-modal={`portfolio-${p.data.slug}`}
                 >
                   <div class="portfolio-tile-head">
                     <h3 class="portfolio-tile-title">{p.data.title}</h3>
@@ -74,7 +78,7 @@ const categories = Array.from(new Set(projects.map((p) => p.data.category))).sor
                   <div class="portfolio-tile-thumb">
                     <img src={thumbnailUrl} alt={p.data.title} loading="lazy" />
                   </div>
-                </button>
+                </Card>
               );
             })}
           </div>
