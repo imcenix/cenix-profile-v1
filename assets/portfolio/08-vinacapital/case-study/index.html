@@ -6,7 +6,7 @@
 <title>VinaCapital — Corporate Website & Brand System · CENIX</title>
 <meta name="description" content="Case study: redesigning VinaCapital's corporate website and extending its brand into a working digital system — colour palette and presentation template.">
 <meta property="og:title" content="VinaCapital — Case study · CENIX">
-<meta property="og:image" content="https://imcenix.com/portfolio/08-vinacapital/case-study/img/cover-og.jpg">
+<meta property="og:image" content="img/cover-og.jpg">
 <script>if(/[?&]export\b/.test(location.search))document.documentElement.classList.add('export')</script>
 <style>
 @font-face{font-family:CSInter;src:url(fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -24,6 +24,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{margin:0;background:var(--off);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 figure{margin:0}
@@ -49,7 +50,7 @@ a{color:inherit}
 .statement em{font-style:normal}
 .lead{font-size:19px;line-height:1.65;color:#3b4652;max-width:560px}
 .dark .lead{color:rgba(255,255,255,.72)}
-section,header,footer{position:relative}
+section,header,footer{position:relative;overflow:clip}
 .sec{padding:150px 0}
 .dark{color:#fff}
 
@@ -141,7 +142,7 @@ section,header,footer{position:relative}
 @keyframes autoScroll{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-1 * var(--dist,0px)))}}
 
 /* ---------- 4. Homepage ---------- */
-.home__head{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:end;margin-bottom:80px}
+.home__head-unused{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:end;margin-bottom:80px}
 .flow{list-style:none;counter-reset:f;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px}
 .flow li{counter-increment:f;font:600 13px/1.4 var(--sans);color:#3b4652}
 .flow li::before{content:counter(f,decimal-leading-zero);color:var(--red);margin-right:8px}
@@ -169,7 +170,7 @@ section,header,footer{position:relative}
 .motion .poster{display:none}
 
 /* ---------- 5. Page system ---------- */
-.pages{background:#fff;overflow:hidden}
+.pages{background:#F7F8F9;overflow:hidden}
 .pages__head{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:end;margin-bottom:90px}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}
 .pgrid .col{display:flex;flex-direction:column;gap:40px}
@@ -239,6 +240,106 @@ section,header,footer{position:relative}
 .next .arr{margin-left:auto;font-size:30px;transition:transform .4s var(--ease)}
 .next:hover .arr{transform:translateX(10px)}
 
+
+/* ---------- Art layers: underlays, watermark, grain ---------- */
+.underlay{position:absolute;inset:0;background-position:center;background-size:cover;pointer-events:none}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mark{position:absolute;pointer-events:none;aspect-ratio:1;background:currentColor;-webkit-mask:url(img/mark.svg) center/contain no-repeat;mask:url(img/mark.svg) center/contain no-repeat}
+.sec>.wrap,.motion>.wrap{position:relative;z-index:2}
+.overview .mark{right:-6vw;top:60px;width:min(46vw,640px);color:var(--sapphire);opacity:.045}
+.gridlines{background-image:linear-gradient(to right,rgba(17,31,46,.055) 1px,transparent 1px);background-size:calc(var(--wrap) / 12) 100%;background-position:center top}
+
+/* Quote band */
+.quote-band{position:relative;overflow:hidden;background:var(--sapphire);color:#fff;padding:170px 0}
+.quote-band .underlay{background-image:url(img/bg/landmark.jpg);opacity:.22;mix-blend-mode:luminosity}
+.quote-band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,45,94,.96) 0%,rgba(15,45,94,.75) 55%,rgba(15,45,94,.35) 100%)}
+.quote-band .wrap{position:relative;z-index:2}
+.quote-band blockquote{margin:0;max-width:980px;padding-left:34px;border-left:3px solid var(--red);font:400 clamp(28px,3.1vw,46px)/1.32 var(--serif);letter-spacing:-.01em}
+.quote-band cite{display:block;margin-top:30px;padding-left:37px;font:700 11.5px/1 var(--sans);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.quote-band .mark{right:6vw;top:50%;width:320px;transform:translateY(-50%);color:#fff;opacity:.08;z-index:1}
+
+/* Research */
+.research{background:var(--midnight);overflow:hidden}
+.research .underlay{background-image:url(img/bg/skyline.jpg);opacity:.12;mix-blend-mode:luminosity;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.research__head{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:end;margin-bottom:90px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)}
+.facts article{background:var(--midnight);padding:40px 36px 36px;min-height:270px;display:flex;flex-direction:column}
+.facts strong{font:700 clamp(46px,4.6vw,68px)/1 var(--sans);letter-spacing:-.045em}
+.facts strong.red{color:#ff4f56}
+.facts p{margin:auto 0 0;padding-top:28px;font-size:15px;line-height:1.6;color:rgba(255,255,255,.72)}
+.facts small{display:block;margin-top:14px;font:700 10px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.sub-h{display:flex;justify-content:space-between;align-items:end;gap:40px;margin:110px 0 34px}
+.sub-h h3{margin:0;font:650 clamp(26px,2.4vw,36px)/1.15 var(--sans);letter-spacing:-.035em;max-width:22ch}
+.sub-h p{margin:0;max-width:440px;color:rgba(255,255,255,.62);font-size:15px}
+.patterns{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pattern{position:relative;border-top:1px solid rgba(255,255,255,.18);padding:26px 4px 0}
+.pattern span{font:400 30px/1 var(--serif);color:#ff4f56}
+.pattern h4{margin:18px 0 8px;font:650 19px/1.3 var(--sans);letter-spacing:-.02em}
+.pattern p{margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.66)}
+.trends{display:flex;flex-wrap:wrap;gap:10px;margin-top:70px}
+.trends span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:11px 18px;font:500 13px/1 var(--sans);color:rgba(255,255,255,.85)}
+.trends b{font-weight:700;color:#ff4f56;margin-right:8px}
+.principles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.principle{background:#fff;color:var(--ink);border-radius:6px;padding:30px 28px 28px;position:relative;overflow:hidden}
+.principle::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--red)}
+.principle small{font:700 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.principle h4{margin:16px 0 10px;font:650 21px/1.2 var(--sans);letter-spacing:-.03em}
+.principle p{margin:0;font-size:14.5px;line-height:1.6;color:#4b5663}
+.sources{margin-top:60px;font-size:12px;line-height:1.7;color:rgba(255,255,255,.42)}
+.sources b{color:rgba(255,255,255,.6);font-weight:600}
+
+/* Before / after */
+.ba-sec{background:var(--off);overflow:hidden}
+.ba-head{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:end;margin-bottom:80px}
+.ba{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;box-shadow:0 50px 120px rgba(17,31,46,.22);--pos:50%;user-select:none;background:#111}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .ba-after{clip-path:inset(0 0 0 var(--pos))}
+.ba .ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.ba .ba-line::after{content:"⟷";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font:700 20px/1 var(--sans);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:18px;z-index:3;padding:8px 13px;border-radius:999px;font:700 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:rgba(14,17,22,.72);color:#fff;backdrop-filter:blur(8px)}
+.tag.l{left:18px}.tag.r{right:18px;background:var(--red)}
+.ba-cap{display:flex;justify-content:space-between;margin-top:16px;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#7b8794}
+.cmp{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:start;margin-top:130px}
+.cmp__text{grid-column:span 4}
+.cmp__pair{grid-column:span 8;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cmp.rev .cmp__text{order:2}.cmp.rev .cmp__pair{order:1}
+.cmp__text h3{margin:0 0 14px;font:650 clamp(26px,2.4vw,34px)/1.15 var(--sans);letter-spacing:-.035em}
+.cmp__text>p{margin:0 0 26px;color:#4b5663}
+.changes{list-style:none;padding:0;margin:0;border-top:1px solid #d5d9de}
+.changes li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid #e3e6ea;font-size:15px;line-height:1.55;color:#3b4652}
+.changes li::before{content:"→";color:var(--red);font-weight:700}
+.frame{position:relative;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 26px 60px rgba(17,31,46,.14),0 0 0 1px rgba(17,31,46,.06)}
+.frame img{width:100%}
+.frame.old{filter:saturate(.85)}
+.frame .tag{top:12px}.frame .tag.l{left:12px}
+.mcmp{display:grid;grid-template-columns:5fr 3fr 3fr;gap:44px;align-items:center;margin-top:130px}
+.mcmp .cmp__text{grid-column:auto}
+.mcmp .phone{margin:0 auto}
+.mcmp .phone{transform:none!important}
+.mcmp .phone .shot{height:520px}
+.mcmp .ph-wrap{position:relative;text-align:center}
+.mcmp .ph-wrap .tag{position:static;display:inline-block;margin-bottom:18px}
+.gains{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;margin-top:130px;background:#d5d9de;border:1px solid #d5d9de}
+.gains div{background:#fff;padding:28px 24px}
+.gains strong{display:block;font:700 30px/1.05 var(--sans);letter-spacing:-.04em;color:var(--ink)}
+.gains strong em{font-style:normal;color:var(--red)}
+.gains span{display:block;margin-top:12px;font-size:13.5px;line-height:1.5;color:#4b5663}
+
+/* Brand underlay */
+.brand .underlay{background-image:url(img/bg/panorama.jpg);opacity:.1;mix-blend-mode:luminosity;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 55%);mask-image:linear-gradient(180deg,#000 0%,transparent 55%)}
+.brand .mark{right:-120px;bottom:-120px;width:560px;color:#fff;opacity:.035}
+
+/* Homepage split */
+.home{background:#EEF1F4;overflow:clip}
+.home .underlay{background-image:url(img/bg/district.jpg);opacity:.09;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.5) 50%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.5) 50%,transparent 100%)}
+.split{display:grid;grid-template-columns:4fr 8fr;gap:70px;align-items:start}
+.split__text{position:sticky;top:110px;padding-top:20px}
+.split__text blockquote{margin:44px 0 0;padding-left:24px;border-left:3px solid var(--red);font:400 22px/1.5 var(--serif);color:#2c3540}
+.split__text blockquote cite{display:block;margin-top:14px;font:700 10.5px/1 var(--sans);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.split__media{margin-right:calc((100vw - var(--wrap)) / -2 - 160px)}
+.split__media .browser{border-radius:12px 0 0 12px}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1100px){
   :root{--wrap:calc(100vw - 56px)}
@@ -251,6 +352,15 @@ section,header,footer{position:relative}
   .phones{justify-content:flex-start;overflow-x:auto;padding:0 28px 90px;scroll-snap-type:x mandatory;margin:0 -28px}
   .phone{scroll-snap-align:center}
   .phones-cap{display:none}
+
+  .research__head,.ba-head,.split{grid-template-columns:1fr;gap:28px}
+  .facts,.patterns{grid-template-columns:1fr}
+  .principles{grid-template-columns:1fr 1fr}
+  .cmp{grid-template-columns:1fr}.cmp__text,.cmp__pair{grid-column:auto}.cmp.rev .cmp__text{order:0}
+  .mcmp{grid-template-columns:1fr;justify-items:center}
+  .gains{grid-template-columns:1fr 1fr}
+  .split__text{position:static}
+  .split__media{margin-right:-28px}
 }
 @media (max-width:700px){
   :root{--wrap:calc(100vw - 40px)}
@@ -273,6 +383,9 @@ section,header,footer{position:relative}
   .track img{width:280px}
   .credits{grid-template-columns:1fr;gap:28px}
   .gstats{gap:32px}
+  .principles,.cmp__pair{grid-template-columns:1fr}
+  .gains{grid-template-columns:1fr}
+  .split__media{margin-right:-20px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -293,6 +406,8 @@ section,header,footer{position:relative}
 .export .shot img{transform:none!important}
 .export .motion video{display:none}.export .motion .poster{display:block}
 .export .marquee{display:none}
+.export .ba{--pos:50%!important}
+.export .split__text{position:static}
 .export .deck-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .export .deck-grid img{border-radius:4px;box-shadow:0 18px 40px rgba(17,31,46,.14)}
 </style>
@@ -327,7 +442,8 @@ section,header,footer{position:relative}
 </header>
 
 <!-- 2. Overview -->
-<section class="sec overview">
+<section class="sec overview gridlines">
+  <span class="mark" aria-hidden="true"></span>
   <div class="wrap">
     <div class="grid">
       <div data-reveal>
@@ -351,12 +467,139 @@ section,header,footer{position:relative}
   </div>
 </section>
 
+<!-- Quote band -->
+<section class="quote-band grain">
+  <div class="underlay" aria-hidden="true"></div>
+  <span class="mark" aria-hidden="true"></span>
+  <div class="wrap" data-reveal>
+    <blockquote>VinaCapital passionately believes in Vietnam. We invest in the country, its workforce, its energy, and its future.</blockquote>
+    <cite>VinaCapital · the belief the new site had to carry</cite>
+  </div>
+</section>
+
+<!-- Research -->
+<section class="sec research dark grain">
+  <div class="underlay" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="research__head">
+      <div data-reveal>
+        <p class="eyebrow">02 <b>— Research</b></p>
+        <h2 class="statement">Trust is designed before a single word is read.</h2>
+      </div>
+      <p class="lead" data-reveal="2">Before drawing a pixel, we looked at the context VinaCapital’s audience lives in, and at what the best asset‑manager websites in the world do differently.</p>
+    </div>
+
+    <div class="facts" data-reveal>
+      <article><strong data-count="89">89</strong><small>million</small><p>Internet users in Vietnam at the end of 2026: 87% of the population, most of them reaching the web through a phone.</p><small>DataReportal · Digital 2027 Vietnam</small></article>
+      <article><strong class="red">27%</strong><p>of financial advisors say asset‑manager websites miss basic expectations, such as organised information and a credible brand appearance.</p><small>J.D. Power · Advisor Online Experience Study</small></article>
+      <article><strong class="red">!</strong><p>Vietnam’s securities regulator warned that scammers set up fake websites and social accounts using fund managers’ names and logos, VinaCapital among them.</p><small>State Securities Commission of Vietnam</small></article>
+    </div>
+
+    <div class="sub-h" data-reveal><h3>What the best asset‑manager sites have in common</h3><p>A benchmark of industry reviews of leading global asset‑manager websites, distilled into six patterns.</p></div>
+    <div class="patterns">
+      <div class="pattern" data-reveal><span>01</span><h4>Type‑led heroes</h4><p>Bold, distinctive headlines carry the message instead of relying on a stock photo alone.</p></div>
+      <div class="pattern" data-reveal="2"><span>02</span><h4>Built for the scroll</h4><p>Pages tell a story top to bottom; carousels only supplement, never hide, key content.</p></div>
+      <div class="pattern" data-reveal="3"><span>03</span><h4>Plain‑language navigation</h4><p>Simple, sticky menus with labels investors understand, not internal product names.</p></div>
+      <div class="pattern" data-reveal><span>04</span><h4>Data made visual</h4><p>Performance, allocation and ESG information shown as clear figures and charts.</p></div>
+      <div class="pattern" data-reveal="2"><span>05</span><h4>Trust in plain sight</h4><p>Security, regulation and protection messages surfaced as signals, not buried in footers.</p></div>
+      <div class="pattern" data-reveal="3"><span>06</span><h4>Mobile, re‑scaled</h4><p>Hierarchy rebuilt for small screens rather than the desktop layout simply shrunk.</p></div>
+    </div>
+
+    <div class="trends" data-reveal>
+      <span><b>2026</b>Calm, consistent visual systems</span><span>Human, real photography</span><span>Transparent figures</span><span>Visible security & compliance</span><span>Micro‑animation, used with restraint</span>
+    </div>
+
+    <div class="sub-h" data-reveal><h3>From insight to design principle</h3><p>Four rules that every page of the new site was checked against.</p></div>
+    <div class="principles">
+      <div class="principle" data-reveal><small>Principle 01</small><h4>Protect before you persuade</h4><p>A fraud warning greets first‑time visitors and stays one tap away on every page.</p></div>
+      <div class="principle" data-reveal="2"><small>Principle 02</small><h4>Say it in the headline</h4><p>Every section opens with a clear title and a one‑line promise, then the detail.</p></div>
+      <div class="principle" data-reveal="3"><small>Principle 03</small><h4>One calm system</h4><p>One palette, one typeface family, one set of components across twelve pages.</p></div>
+      <div class="principle" data-reveal="4"><small>Principle 04</small><h4>Motion that informs</h4><p>Animation reveals hierarchy and pace; it never competes with figures or text.</p></div>
+    </div>
+
+    <p class="sources"><b>Sources:</b> DataReportal, Digital 2027: Vietnam · J.D. Power, 2023 U.S. Advisor Online Experience Study · State Securities Commission of Vietnam investor warning (via VSD) · Kurtosys, 25 of the Best Asset Management Websites · Digidop, 2026 Design Trends for Finance Websites.</p>
+  </div>
+</section>
+
+<!-- Before / after -->
+<section class="sec ba-sec gridlines">
+  <div class="wrap">
+    <div class="ba-head">
+      <div data-reveal>
+        <p class="eyebrow">03 <b>— Before &amp; after</b></p>
+        <h2 class="statement">Same conviction. A far clearer way to say it.</h2>
+      </div>
+      <p class="lead" data-reveal="2">The current vinacapital.com carries the right message but asks visitors to work for it. Drag the handle to compare the first screen, then see what changed section by section.</p>
+    </div>
+
+    <div class="ba" id="ba" data-reveal>
+      <img src="img/ba/old-hero.jpg" alt="Current vinacapital.com homepage">
+      <img class="ba-after" src="img/ba/new-hero.jpg" alt="New VinaCapital homepage">
+      <span class="tag l">Before · vinacapital.com</span><span class="tag r">After · new design</span>
+      <span class="ba-line" aria-hidden="true"></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    </div>
+    <div class="ba-cap"><span>Two‑tier header · statement floating over photo</span><span>One header · headline, lead and call to action</span></div>
+
+    <div class="cmp">
+      <div class="cmp__text" data-reveal>
+        <h3>Investment solutions</h3>
+        <p>The three ways to invest are the commercial heart of the homepage.</p>
+        <ul class="changes">
+          <li>Icon tiles with titles only became numbered cards with a one‑line explanation each.</li>
+          <li>A red band frames the offer and makes it the first colour moment on the page.</li>
+          <li>Every card ends in a clear next step instead of a single shared button.</li>
+        </ul>
+      </div>
+      <div class="cmp__pair">
+        <figure class="frame old" data-reveal="2"><span class="tag l">Before</span><img loading="lazy" src="img/ba/old-solutions.jpg" alt="Current investment solutions block"></figure>
+        <figure class="frame" data-reveal="3"><span class="tag r">After</span><img loading="lazy" src="img/ba/new-solutions.jpg" alt="New investment solutions block"></figure>
+      </div>
+    </div>
+
+    <div class="cmp rev">
+      <div class="cmp__text" data-reveal>
+        <h3>News &amp; insights</h3>
+        <p>Research is VinaCapital’s strongest proof of expertise, so it has to be readable.</p>
+        <ul class="changes">
+          <li>A three‑item carousel became a lead story plus a scannable, dated list.</li>
+          <li>The latest insight moved off a busy chart photo onto a calm, high‑contrast band.</li>
+          <li>Dates, categories and arrows give every headline the same clear rhythm.</li>
+        </ul>
+      </div>
+      <div class="cmp__pair">
+        <figure class="frame old" data-reveal="2"><span class="tag l">Before</span><img loading="lazy" src="img/ba/old-news.jpg" alt="Current news and insight blocks"></figure>
+        <figure class="frame" data-reveal="3"><span class="tag r">After</span><img loading="lazy" src="img/ba/new-news.jpg" alt="New news and insight blocks"></figure>
+      </div>
+    </div>
+
+    <div class="mcmp">
+      <div class="cmp__text" data-reveal>
+        <h3>The first screen on a phone</h3>
+        <p>On the current site the opening statement runs over the photo for nine lines and the call to action falls below the fold. The new hero fits headline, lead and button into the first screen, and the three solutions no longer take three full screens to scroll past.</p>
+      </div>
+      <div class="ph-wrap" data-reveal="2"><span class="tag l">Before</span><div class="phone"><div class="shot auto" data-speed="40"><img loading="lazy" src="img/ba/old-mobile.jpg" alt="Current site on mobile"></div></div></div>
+      <div class="ph-wrap" data-reveal="3"><span class="tag r">After</span><div class="phone"><div class="shot auto" data-speed="40"><img loading="lazy" src="img/m/index.jpg" alt="New site on mobile"></div></div></div>
+    </div>
+
+    <div class="gains" data-reveal>
+      <div><strong><em>1</em> header</strong><span>instead of a menu bar plus a separate logo bar</span></div>
+      <div><strong>Above <em>the fold</em></strong><span>headline, lead and call to action on desktop and mobile</span></div>
+      <div><strong><em>3/3</em> solutions</strong><span>now explained on the homepage, not behind a click</span></div>
+      <div><strong><em>7</em> asset classes</strong><span>promoted from a bullet list to their own band</span></div>
+      <div><strong>Fraud <em>warning</em></strong><span>shown on first visit, linked from every page</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- 3. Brand foundation -->
-<section class="sec brand dark">
+<section class="sec brand dark grain">
+  <div class="underlay" aria-hidden="true"></div>
+  <span class="mark" aria-hidden="true"></span>
   <div class="wrap">
     <div class="brand__head">
       <div data-reveal>
-        <p class="eyebrow">02 <b>— Brand foundation</b></p>
+        <p class="eyebrow">04 <b>— Brand foundation</b></p>
         <h2 class="statement">Red is the signature, <em>never</em> the background.</h2>
       </div>
       <p class="lead" data-reveal="2">The brand book defined red and black. Digital needed depth, so the palette was unified around Sapphire and Midnight blues, warm off‑whites for long reading, and red kept for the moments that matter: the logo, a key number, a call to action.</p>
@@ -410,22 +653,25 @@ section,header,footer{position:relative}
 
 <!-- 4. Homepage -->
 <section class="sec home">
+  <div class="underlay" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="home__head">
-      <div data-reveal>
-        <p class="eyebrow">03 <b>— Homepage</b></p>
-        <h2 class="statement">One scroll, from <em>belief</em> to proof.</h2>
+    <div class="split">
+      <div class="split__text">
+        <div data-reveal>
+          <p class="eyebrow">05 <b>— Homepage</b></p>
+          <h2 class="statement">One scroll, from belief to proof.</h2>
+          <p class="lead" style="margin-top:26px">The homepage reads like an investment thesis: a conviction, the ways to invest, the breadth of the platform, then the evidence.</p>
+          <ol class="flow"><li>Hero</li><li>Long‑term belief</li><li>Investment solutions</li><li>Seven asset classes</li><li>News & insights</li><li>Responsible investment</li><li>Capability in numbers</li></ol>
+          <blockquote>Creating value from Vietnam’s remarkable growth.<cite>Homepage headline</cite></blockquote>
+        </div>
       </div>
-      <div data-reveal="2">
-        <p class="lead">The homepage reads like an investment thesis: a conviction, the ways to invest, the breadth of the platform, then the evidence.</p>
-        <ol class="flow"><li>Hero</li><li>Long‑term belief</li><li>Investment solutions</li><li>Seven asset classes</li><li>News & insights</li><li>Responsible investment</li><li>Capability in numbers</li></ol>
+      <div class="split__media" data-reveal="2">
+        <div class="browser">
+          <div class="browser__bar"><i></i><i></i><i></i><span>vinacapital.com</span></div>
+          <div class="shot auto" data-speed="55"><img src="img/d/index.jpg" alt="VinaCapital homepage, full length"></div>
+        </div>
       </div>
     </div>
-    <div class="browser" data-reveal>
-      <div class="browser__bar"><i></i><i></i><i></i><span>vinacapital.com</span></div>
-      <div class="shot auto" data-speed="55"><img src="img/d/index.jpg" alt="VinaCapital homepage, full length"></div>
-    </div>
-
     <div class="details">
       <figure class="detail d-fraud" data-reveal>
         <img loading="lazy" src="img/d/crop-fraud.jpg" alt="Fraud warning dialog">
@@ -460,11 +706,11 @@ section,header,footer{position:relative}
 </section>
 
 <!-- 5. Page system -->
-<section class="sec pages">
+<section class="sec pages gridlines">
   <div class="wrap">
     <div class="pages__head">
       <div data-reveal>
-        <p class="eyebrow">04 <b>— Page system</b></p>
+        <p class="eyebrow">06 <b>— Page system</b></p>
         <h2 class="statement">Twelve pages, <em>one</em> grammar.</h2>
       </div>
       <p class="lead" data-reveal="2">Funds, ESG, education, careers: every page is assembled from the same parts. A wedge‑cornered hero, the red eyebrow rule, numbered cards and quiet data tables, so new content always lands on‑brand. Hover a page to scroll it.</p>
@@ -490,11 +736,12 @@ section,header,footer{position:relative}
 </section>
 
 <!-- 6. Mobile -->
-<section class="sec mobile dark">
+<section class="sec mobile dark grain">
+  <span class="mark" aria-hidden="true" style="left:-140px;bottom:-160px;width:620px;color:#fff;opacity:.07"></span>
   <div class="wrap">
     <div class="mobile__head">
       <div data-reveal>
-        <p class="eyebrow">05 <b>— Mobile</b></p>
+        <p class="eyebrow">07 <b>— Mobile</b></p>
         <h2 class="statement">Designed for the phone in <em>every</em> investor’s hand.</h2>
       </div>
       <p class="lead" data-reveal="2">Every layout holds up at 390px: thumb‑sized tabs, stacked fund tables and hero type that still lands with weight, from the homepage to the MiO app page.</p>
@@ -514,6 +761,7 @@ section,header,footer{position:relative}
 
 <!-- 9. Closing -->
 <footer class="end">
+  <span class="mark" aria-hidden="true" style="right:-80px;bottom:-120px;width:520px;color:var(--red);opacity:.08"></span>
   <div class="wrap">
     <h2 data-reveal>Thank you.</h2>
     <dl class="credits" data-reveal="2">
@@ -538,6 +786,9 @@ section,header,footer{position:relative}
       var sp=+(shot.dataset.speed||70);shot.style.setProperty('--dur',Math.max(8,dist/sp)+'s');shot.style.setProperty('--hdur',Math.max(3,dist/450)+'s')};
     img.complete?go():img.addEventListener('load',go);
   }
+  var ba=document.getElementById('ba');
+  if(ba){var r=ba.querySelector('input');r.addEventListener('input',function(){ba.style.setProperty('--pos',r.value+'%')});
+    if(!exp){var bio=new IntersectionObserver(function(es){if(es[0].isIntersecting){bio.disconnect();var t0=performance.now();(function f(n){var p=Math.min(1,(n-t0)/1800);var v=50+Math.sin(p*Math.PI*2)*22*(1-p);ba.style.setProperty('--pos',v+'%');r.value=v;if(p<1)requestAnimationFrame(f)})(t0)}},{threshold:.5});bio.observe(ba)}}
   var shots=[].slice.call(document.querySelectorAll('.shot'));
   if(exp){reveal.forEach(function(e){e.classList.add('in')});[].forEach.call(document.querySelectorAll('img[loading=lazy]'),function(i){i.loading='eager'});return}
   shots.forEach(measure);
