@@ -2370,5 +2370,13 @@
   {
     "path": "assets/news/ceo-twitch-dan-clancy-tu-chuc/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/youtube-cat-nhac-ai-khoi-tien-subscription/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/pebble-index-01-nhan-75-do-goi-ai-agent/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
   }
 ]
