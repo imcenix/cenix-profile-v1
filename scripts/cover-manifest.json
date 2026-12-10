@@ -2210,5 +2210,13 @@
   {
     "path": "assets/news/amazon-meta-dam-phan-go-chan-muse/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+  },
+  {
+    "path": "assets/news/sp-can-nhac-ha-tin-nhiem-nvidia/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/cybertruck-xe-tai-cu-ban-nhanh-nhat-my/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/04/tesla-cybertruck-fleet.jpg?resize=1200,800"
   }
 ]
