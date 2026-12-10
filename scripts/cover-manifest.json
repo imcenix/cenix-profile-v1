@@ -2246,5 +2246,37 @@
   {
     "path": "assets/news/rival-app-the-thao-nu/cover.png",
     "url": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562"
+  },
+  {
+    "path": "assets/news/anthropic-hoan-train-model-moi-amodei-doi-luat-giam-toc/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675"
+  },
+  {
+    "path": "assets/news/aws-quick-docs-sheets-slides-thach-thuc-microsoft-google/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
+  },
+  {
+    "path": "assets/news/google-tach-lich-su-tim-kiem-khoi-huan-luyen-ai/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+  },
+  {
+    "path": "assets/news/apple-bat-tay-bao-chi-cho-siri-ai/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648"
+  },
+  {
+    "path": "assets/news/nuvacore-cpu-dinh-gia-2-2-ty-usd/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806"
+  },
+  {
+    "path": "assets/news/chatgpt-6-2-astra-giai-ma-so-phac-thao-1808/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+  },
+  {
+    "path": "assets/news/anh-khao-sat-xac-minh-tuoi-bang-can-cuoc-mang-xa-hoi/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/tiktok-age-check-2298273977.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/astrobase-goi-75-trieu-usd-ten-lua-tai-su-dung/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800"
   }
 ]
