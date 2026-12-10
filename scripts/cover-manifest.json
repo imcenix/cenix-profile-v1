@@ -2182,5 +2182,33 @@
   {
     "path": "assets/news/uber-nuro-thu-robotaxi-lucid-khong-nguoi-lai/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/11/uber-nuro-Driverless-Image-.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/fcc-duyet-spacex-trung-tam-du-lieu-ai-ngoai-khong-gian/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/space-tesla-cybertruck.jpg?resize=1200,801"
+  },
+  {
+    "path": "assets/news/chatgpt-gop-chat-va-work-chung-han-muc/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/1password-bi-xam-nhap-he-thong-noi-bo/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2018/11/3-1password.png?w=1200"
+  },
+  {
+    "path": "assets/news/42-tong-chuong-ly-chan-character-ai-dau-gia-chat/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/06/Character-Calls-Image-feat.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/whatsapp-hen-gio-gui-tin-nhan/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/WhatsApp-schedule.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/new-york-cam-do-choi-ai-5-nam/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2237660127.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/amazon-meta-dam-phan-go-chan-muse/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
   }
 ]
