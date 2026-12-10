@@ -7,6 +7,9 @@
 //   → <figure class="editorial-figure"><img …><figcaption>Caption text here</figcaption></figure>
 // An image with empty alt (`![](…)`) simply becomes a caption-less figure.
 //
+// Markdown tables are wrapped in <div class="table-scroll" data-cols="N"> so
+// wide tables scroll inside their own frame on mobile.
+//
 // Scoped to assets/blog/** so portfolio project pages are left untouched.
 
 export default function rehypeBlogFigures() {
@@ -43,10 +46,34 @@ export default function rehypeBlogFigures() {
             properties: { className: ['editorial-figure'] },
             children: figureChildren,
           };
+        } else if (child.type === 'element' && child.tagName === 'table') {
+          node.children[i] = {
+            type: 'element',
+            tagName: 'div',
+            properties: {
+              className: ['table-scroll'],
+              dataCols: String(countColumns(child)),
+              tabIndex: 0,
+            },
+            children: [child],
+          };
         } else {
           walk(child);
         }
       }
+    }
+
+    function countColumns(node) {
+      if (node.type === 'element' && node.tagName === 'tr') {
+        return node.children.filter(
+          (c) => c.type === 'element' && (c.tagName === 'th' || c.tagName === 'td')
+        ).length;
+      }
+      for (const c of node.children ?? []) {
+        const n = countColumns(c);
+        if (n) return n;
+      }
+      return 0;
     }
 
     function isStandaloneImageParagraph(node) {

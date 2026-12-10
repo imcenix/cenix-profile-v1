@@ -28,6 +28,7 @@ const { Content } = await render(post);
 const info = getEmbedInfo(post.data.url ?? null);
 const folder = post.id.split('/')[0];
 const heroImage = post.data.thumbnail ? `/blog/${folder}/${post.data.thumbnail}` : '';
+const socialImage = post.data.og_image ? `/blog/${folder}/${post.data.og_image}` : heroImage;
 
 const formatDate = (iso: string) => {
   const d = new Date(iso);
@@ -42,10 +43,10 @@ const minutes = readMinutes(post.body);
 ---
 
 <BaseLayout
-  title={`${post.data.title} — Cenix`}
-  description={post.data.excerpt ?? undefined}
+  title={`${post.data.seo_title || post.data.title} — Cenix`}
+  description={post.data.seo_description || post.data.excerpt || undefined}
   activeNav="blog"
-  socialImage={heroImage || undefined}
+  socialImage={socialImage || undefined}
   canonicalUrl={`/blog/${post.data.slug}/`}
   ogType="article"
 >
@@ -318,6 +319,57 @@ const minutes = readMinutes(post.body);
   .blog-detail :global(.magazine-prose .editorial-columns > *) { break-inside: avoid; }
   .blog-detail :global(.magazine-prose .editorial-columns > :first-child) { margin-top: 0; }
 
+  /* Tables — wrapped in .table-scroll by rehype-blog-figures.mjs --- */
+  .blog-detail :global(.magazine-prose .table-scroll) {
+    margin: 2rem 0 2.4rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid rgba(20, 17, 13, .14);
+    border-radius: 6px;
+    background: #fff;
+  }
+  .blog-detail :global(.magazine-prose table) {
+    width: 100%;
+    border-collapse: collapse;
+    color: #26221c;
+    font-family: var(--font-body);
+    font-size: .95rem;
+    line-height: 1.55;
+    text-align: left;
+  }
+  .blog-detail :global(.magazine-prose :is(th, td)) {
+    padding: .85rem 1.1rem;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(20, 17, 13, .1);
+  }
+  .blog-detail :global(.magazine-prose th) {
+    background: #14110d;
+    color: #fff;
+    font-size: .84rem;
+    font-weight: 700;
+    border-bottom: 0;
+  }
+  .blog-detail :global(.magazine-prose tbody tr:last-child td) { border-bottom: 0; }
+  .blog-detail :global(.magazine-prose tbody tr:nth-child(even)) { background: rgba(20, 17, 13, .03); }
+  .blog-detail :global(.magazine-prose tbody td:first-child) { color: #14110d; font-weight: 600; }
+
+  /* Footnote links, anchor targets & checklists ------------------- */
+  .blog-detail :global(.magazine-prose sup) { margin-left: .15em; font-size: .68em; line-height: 0; }
+  .blog-detail :global(.magazine-prose sup a) { border-bottom: 0; color: var(--color-blue); }
+  .blog-detail :global(.magazine-prose p:has(> a[id]:only-child:empty)) { margin: 0; }
+  .blog-detail :global(.magazine-prose a[id]:empty) { border-bottom: 0; scroll-margin-top: 2rem; }
+  .blog-detail :global(.magazine-prose ul.contains-task-list) { padding-left: 0; list-style: none; }
+  .blog-detail :global(.magazine-prose .task-list-item) { position: relative; padding-left: 2em; }
+  .blog-detail :global(.magazine-prose .task-list-item input) {
+    position: absolute;
+    top: .5em;
+    left: 0;
+    width: 1.05em;
+    height: 1.05em;
+    margin: 0;
+    accent-color: var(--color-blue);
+  }
+
   /* Inline images without an explicit caption stay clean & framed */
   .blog-detail :global(.magazine-prose > p:has(> img:only-child)) {
     max-width: none;
@@ -333,5 +385,9 @@ const minutes = readMinutes(post.body);
     .blog-detail :global(.magazine-prose > p:first-of-type::first-letter) { font-size: 4.1em; }
     .blog-detail :global(.magazine-prose figure.editorial-figure) { width: 100%; margin: 2.4rem 0; }
     .blog-detail :global(.magazine-prose .editorial-columns) { column-count: 1; }
+    .blog-detail :global(.magazine-prose .table-scroll table) { font-size: .9rem; }
+    .blog-detail :global(.magazine-prose .table-scroll[data-cols='3'] table) { min-width: 560px; }
+    .blog-detail :global(.magazine-prose .table-scroll[data-cols='4'] table) { min-width: 720px; }
+    .blog-detail :global(.magazine-prose :is(th, td)) { padding: .75rem .95rem; }
   }
 </style>

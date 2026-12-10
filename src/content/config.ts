@@ -98,6 +98,10 @@ const blog = defineCollection({
     thumbnail: z.string().optional(),
     // Short blurb shown in the blog grid card
     excerpt: z.string().nullable().optional(),
+    // Optional SEO overrides — fall back to title / excerpt / thumbnail
+    seo_title: z.string().nullable().optional(),
+    seo_description: z.string().nullable().optional(),
+    og_image: z.string().nullable().optional(),
     // Tags shown as small pills on the card
     tags: z.array(z.string()).default([]),
     // Optional manual display order. Smaller numbers appear first.

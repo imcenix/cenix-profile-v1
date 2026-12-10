@@ -252,6 +252,8 @@ const formatDate = (iso: string) =>
     aspect-ratio: 16 / 9;
     margin-bottom: .3rem;
   }
+  /* Covers taller than 16:9 keep their headline in frame */
+  .news-highlight-media img { object-position: 50% 30%; }
   .news-highlight-title {
     font-family: var(--font-heading-vn);
     font-weight: 700;
