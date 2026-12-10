@@ -2066,5 +2066,41 @@
   {
     "path": "assets/news/daydream-agent-stylist-ai-mua-do-ho/cover.jpeg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/11/2daydream-agent-1.jpeg?w=1024"
+  },
+  {
+    "path": "assets/news/nvidia-khong-dua-jensen-huang-tro-lai-ghe-ceo/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-Huang-nvidia.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/nvidia-bo-ban-h200-cho-trung-quoc-doanh-thu-115-ty/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/03/jensen-huang-gtc-getty.jpg?resize=1200,781"
+  },
+  {
+    "path": "assets/news/amazon-google-nam-gan-30-anthropic-sau-ipo/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2022/09/GettyImages-1415078085.jpg?resize=1200,721"
+  },
+  {
+    "path": "assets/news/waymo-tam-dung-chay-cao-toc-toan-nuoc-my/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/11/SF_WAYMO-FREEWAY_FRONT.jpg?resize=1200,801"
+  },
+  {
+    "path": "assets/news/apple-icloud-app-store-sap-do-cap-nhat-noi-bo/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2021/08/icloud-pattern-with-key.jpg?resize=1200,780"
+  },
+  {
+    "path": "assets/news/gemini-luu-chat-tam-thoi-2-thang/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/google-gemini-app.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/isomorphic-labs-goi-5-ty-usd-thuoc-ai/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2151467531.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/meta-ra-app-direct-tach-tin-nhan-instagram/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/Screenshot-2026-11-17-at-9.43.05-AM.png?resize=1200,657"
+  },
+  {
+    "path": "assets/news/spotify-artist-profile-protection-chong-deepfake/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/Hero-asset.png?resize=1200,675"
   }
 ]
