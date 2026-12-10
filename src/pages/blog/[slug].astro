@@ -308,6 +308,27 @@ const minutes = readMinutes(post.body);
     line-height: 1.5;
   }
 
+  /* Figure layouts: #side, #float, #zoom (see rehype-blog-figures) -- */
+  .blog-detail :global(.magazine-prose figure.editorial-figure--zoom a) {
+    display: block;
+    border-bottom: 0;
+    cursor: zoom-in;
+  }
+  .blog-detail :global(.magazine-prose figure.editorial-figure--side) {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 1.75rem;
+    align-items: end;
+  }
+  .blog-detail :global(.magazine-prose figure.editorial-figure--side figcaption) { margin: 0; }
+  .blog-detail :global(.magazine-prose figure.editorial-figure--float) {
+    float: left;
+    width: 300px;
+    margin: .5rem 2rem 1.25rem 0;
+  }
+  .blog-detail :global(.magazine-prose :is(h2, h3, .table-scroll, figure:not(.editorial-figure--float))) { clear: both; }
+  .blog-detail :global(.magazine-prose :is(h2, h3) + figure.editorial-figure:not(.editorial-figure--float)) { margin-top: 1.4rem; }
+
   /* Two-column body block ("chia cột cho đẹp") -------------------- */
   .blog-detail :global(.magazine-prose .editorial-columns) {
     max-width: none;
@@ -384,6 +405,15 @@ const minutes = readMinutes(post.body);
     .blog-detail :global(.magazine-prose) { font-size: 1.08rem; line-height: 1.8; }
     .blog-detail :global(.magazine-prose > p:first-of-type::first-letter) { font-size: 4.1em; }
     .blog-detail :global(.magazine-prose figure.editorial-figure) { width: 100%; margin: 2.4rem 0; }
+    .blog-detail :global(.magazine-prose figure.editorial-figure--side) {
+      grid-template-columns: 1fr;
+      gap: .85rem;
+    }
+    .blog-detail :global(.magazine-prose figure.editorial-figure--float) {
+      float: none;
+      width: 100%;
+      margin: 1.4rem 0 1.8rem;
+    }
     .blog-detail :global(.magazine-prose .editorial-columns) { column-count: 1; }
     .blog-detail :global(.magazine-prose .table-scroll table) { font-size: .9rem; }
     .blog-detail :global(.magazine-prose .table-scroll[data-cols='3'] table) { min-width: 560px; }

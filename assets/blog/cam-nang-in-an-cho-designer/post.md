@@ -41,6 +41,8 @@ Một quy cách sản xuất hoàn chỉnh cần trả lời bảy câu hỏi: k
 <a id="phan-1"></a>
 ## 1. Các loại giấy in và định lượng GSM
 
+![Mẫu bề mặt giấy và carton khác nhau. Hình minh họa AI, không dùng để xác định mã giấy thực tế.](images/cac-loai-giay.webp#side)
+
 ### Các loại giấy phổ biến
 
 | Loại giấy | Đặc điểm | Định lượng tham khảo | Ứng dụng |
@@ -99,9 +101,13 @@ Các mức trên là điểm khởi đầu để lấy mẫu và báo giá, khô
 
 ### In Offset (Offset Lithography)
 
+![Minh họa hệ thống máy in Offset và các cụm mực. Hình AI.](images/in-offset.webp#float)
+
 Hình ảnh từ bản in được truyền qua ống cao su rồi mới lên giấy. Offset phù hợp với ấn phẩm thương mại, đặc biệt là catalogue, tạp chí, brochure, túi giấy và hộp giấy. Ưu điểm là chất lượng ổn định khi quy trình được kiểm soát, khả năng sử dụng màu pha và chi phí đơn vị giảm khi sản lượng tăng. Đổi lại, cần chi phí bản in, thiết lập máy và hao hụt khởi động.
 
 ### In kỹ thuật số (Digital Printing)
+
+![Minh họa máy in kỹ thuật số thương mại. Hình AI.](images/in-ky-thuat-so.webp#float)
 
 Dữ liệu số điều khiển quá trình tạo ảnh mà không cần bản in offset cố định. Các hệ thống có thể dùng toner, mực lỏng hoặc công nghệ in phun. Digital thích hợp cho đơn hàng nhỏ, bản mẫu, thời gian gấp và nội dung biến đổi như tên khách mời hoặc mã riêng trên từng bản. Màu sắc và khả năng gia công phụ thuộc vào máy, mực và vật liệu tương thích.
 
@@ -128,6 +134,10 @@ UV mô tả cơ chế đóng rắn của mực, không phải một phương ph�
 ## 3. Hệ màu trong in ấn
 
 ### RGB, CMYK và Pantone
+
+![So sánh RGB, CMYK và màu pha.](images/rgb-cmyk-mau-pha.webp#zoom)
+
+![Quạt mẫu màu và bản kiểm tra màu in. Hình AI; màu hiển thị không thay thế mẫu Pantone vật lý.](images/quat-mau-pantone.webp#side)
 
 | Hệ màu | Bản chất | Sử dụng |
 |---|---|---|
@@ -161,6 +171,8 @@ TAC (Total Area Coverage) là tổng tỷ lệ phần trăm các kênh mực qu�
 
 ### Cán màng (Lamination)
 
+![Minh họa sự khác biệt cảm quan giữa bề mặt bóng, mờ và bề mặt có texture. Hình AI.](images/can-mang.webp#side)
+
 | Loại màng | Hiệu ứng | Ứng dụng |
 |---|---|---|
 | Gloss | Bóng, tăng cảm giác rực màu | Bao bì, bìa ấn phẩm |
@@ -173,6 +185,8 @@ Couché Matt là bề mặt giấy; cán mờ là thêm một lớp màng. Giấ
 
 ### Ép kim (Foil Stamping)
 
+![Minh họa foil vàng, bạc và rose gold. Hình AI; cần duyệt mã foil thực tế.](images/ep-kim.webp#float)
+
 Ép kim nóng dùng khuôn, nhiệt và áp lực để chuyển lớp foil lên bề mặt. Có vàng bóng, vàng mờ, champagne gold, bạc, rose gold, đồng, hologram và nhiều màu khác. Ngoài ép kim nóng còn có cold foil và digital foil với cơ chế chuyển foil khác nhau.
 
 | Kỹ thuật | Hiệu ứng |
@@ -184,6 +198,8 @@ Couché Matt là bề mặt giấy; cán mờ là thêm một lớp màng. Giấ
 Với thiết kế luxury, champagne gold hoặc vàng satin có thể tạo cảm giác tiết chế hơn vàng gương. Đây là lựa chọn thẩm mỹ, không phải quy chuẩn. Hãy duyệt mẫu foil trên đúng giấy và màng, ghi mã foil và vị trí gia công. Chi tiết quá mảnh hoặc quá sát nhau cần kiểm tra bằng mẫu ép thật.
 
 ### UV định vị và dập nổi/chìm
+
+![Từ trái sang phải: hiệu ứng dập nổi, dập chìm và UV bóng định vị. Hình AI.](images/dap-noi-dap-chim-uv.webp#side)
 
 | Kỹ thuật | Tác dụng |
 |---|---|
@@ -200,11 +216,17 @@ Có thể kết hợp ép kim và dập nổi, nhưng cần chốt thứ tự gi
 
 ### Cấn và bế khác nhau thế nào?
 
+![So sánh cấn tạo đường gấp và bế cắt tạo hình.](images/can-va-be.webp#zoom)
+
 **Cấn (Creasing)** tạo rãnh để giấy gấp đúng vị trí, hạn chế nứt. **Bế (Die-cutting)** cắt vật liệu theo hình dạng mong muốn. Một khuôn dao có thể tích hợp cả đường cắt và đường cấn.
 
 Ví dụ: khi sản xuất túi giấy, đường bao và lỗ xỏ quai được cắt/bế; các đường gấp hông, miệng và đáy được cấn. Giấy dày, nền màu đậm hoặc có cán màng nên thử cấn trên đúng vật liệu. Chiều thớ song song với đường gấp chính thường giúp gấp thuận lợi hơn.
 
 ### Bản vẽ khuôn bế (Dieline)
+
+![Sơ đồ nguyên lý các đường kỹ thuật.](images/dieline.webp#zoom)
+
+![Minh họa mẫu hộp trắng và khổ trải hộp. Hình AI.](images/mau-hop-trang.webp#side)
 
 | Layer kỹ thuật | Chức năng | Quy ước minh họa |
 |---|---|---|
@@ -229,9 +251,13 @@ Các màu và tên layer chỉ là ví dụ. Lấy khuôn do nhà in xác nhận
 
 ### Bồi giấy (Mounting/Laminating Board)
 
+![Các lớp vật liệu của hộp cứng bồi giấy.](images/boi-giay-hop-cung.webp#zoom)
+
 Bồi là dán các lớp vật liệu vào nhau nhằm tăng độ dày, độ cứng hoặc tạo mặt hoàn thiện. Ví dụ, hộp quà cứng dùng lõi carton lạnh 2,5 mm, bên ngoài bồi Couché 150 gsm đã in và cán mờ. Cần kiểm soát chiều thớ, độ ẩm, keo và độ phẳng để tránh cong vênh.
 
 ### Các kiểu gấp brochure
+
+![Bốn kiểu gấp brochure thường gặp.](images/kieu-gap-brochure.webp#zoom)
 
 | Kiểu gấp | Đặc điểm |
 |---|---|
@@ -244,6 +270,8 @@ Bồi là dán các lớp vật liệu vào nhau nhằm tăng độ dày, độ 
 Hãy làm dummy đúng tỷ lệ trước khi dàn nội dung; không chia các cánh bằng nhau một cách máy móc.
 
 ### Các kiểu đóng cuốn
+
+![Minh họa sáu kiểu đóng cuốn.](images/kieu-dong-cuon.webp#zoom)
 
 | Kỹ thuật | Đặc điểm |
 |---|---|
@@ -284,6 +312,8 @@ Phân biệt tờ và trang: một tờ có hai mặt, còn một tờ in gấp 
 
 ### Khổ giấy ISO 216
 
+![Khổ A0 đến A6 và kích thước chuẩn.](images/kho-giay-a.webp#zoom)
+
 | Khổ | Kích thước mm | Kích thước cm |
 |---|---|---|
 | A0 | 841 × 1189 | 84,1 × 118,9 |
@@ -298,6 +328,8 @@ Hệ khổ A có tỷ lệ lý thuyết 1 : √2, kích thước được làm t
 
 ### Bleed, Trim và Safe Zone
 
+![Ba vùng kỹ thuật cần kiểm soát khi thiết kế file in.](images/bleed-trim-safe-zone.webp#zoom)
+
 - **Trim:** đường cắt và kích thước thành phẩm.
 - **Bleed:** phần hình nền tràn ra ngoài đường cắt, để tránh hở viền trắng khi xén.
 - **Safe Zone:** vùng bên trong đường cắt, giúp nội dung quan trọng tránh bị xén vào.
@@ -307,6 +339,8 @@ Mức tham khảo cho ấn phẩm giấy là bleed 3 mm mỗi cạnh, safe zone 
 Ví dụ A4: Artboard/Page Size là 210 × 297 mm; bleed 3 mm bốn cạnh tạo vùng hình ảnh tổng cộng 216 × 303 mm. Không tăng kích thước trang thành phẩm để thay thế khai báo bleed. Xuất PDF kèm dấu xén chỉ khi nhà in yêu cầu.
 
 ### PPI, DPI và LPI
+
+![Cùng ảnh bitmap, khi tăng kích thước in, Effective PPI giảm.](images/effective-ppi.webp#zoom)
 
 PPI là số pixel trên một inch của ảnh ở kích thước in; DPI là mật độ điểm thiết bị tạo ra; LPI là mật độ đường tram trong kỹ thuật tram truyền thống. Khi kiểm tra ảnh, cần nhìn **Effective PPI** ở kích thước cuối cùng, không chỉ con số trong Photoshop. Ảnh 300 PPI phóng lên 200% sẽ còn 150 PPI hiệu dụng.<sup><a href="#nguon-9">[9]</a></sup>
 
@@ -387,6 +421,8 @@ Cần thống nhất phiên bản tiêu chuẩn, điều kiện in và dung sai 
 <a id="phan-9"></a>
 ## 9. Những lỗi sản xuất thường gặp
 
+![Bốn lỗi thường gặp, được mô phỏng bằng sơ đồ.](images/loi-in-thuong-gap.webp#zoom)
+
 | Lỗi | Nguyên nhân có thể gặp | Cách phòng tránh |
 |---|---|---|
 | Nứt đường gấp | Sai thớ giấy, cấn không phù hợp, lớp mực hoặc màng bị giòn | Thử cấn gấp trên giấy thật, chọn chiều thớ phù hợp |
@@ -402,6 +438,10 @@ Cần thống nhất phiên bản tiêu chuẩn, điều kiện in và dung sai 
 
 <a id="phan-10"></a>
 ## 10. Quy trình duyệt sản xuất chuyên nghiệp
+
+![Quy trình chín bước duyệt sản xuất.](images/quy-trinh-duyet.webp#zoom)
+
+![Minh họa kiểm tra bản in với kính soi tram và bảng màu. Hình AI.](images/kinh-soi-tram.webp#side)
 
 1. **Chốt quy cách:** kích thước, số lượng, công nghệ, vật liệu, màu, gia công, yêu cầu sử dụng và ngân sách.
 2. **Lấy mẫu vật liệu:** giấy, màng, foil, dây, mẫu in tương đương; lưu mã đã duyệt.
