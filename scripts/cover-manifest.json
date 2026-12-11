@@ -2466,5 +2466,33 @@
   {
     "path": "assets/news/realta-fusion-plasma-23-trieu-do-c/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/12/wham-thermal.jpg"
+  },
+  {
+    "path": "assets/news/ky-su-google-nghi-viec-vi-toc-do-ai-lieu-linh/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/nscale-tam-dung-du-an-data-center-cho-anthropic/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/gemini-trong-chrome-tu-ap-dung-skill/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/conduct-cuu-nhan-su-palantir-dinh-gia-1-35-ty-usd/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/meta-edits-ra-goi-tra-phi-edit-plus/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704"
+  },
+  {
+    "path": "assets/news/hawley-du-luat-tam-dung-xay-data-center/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/runlayer-goi-90-trieu-usd-bao-mat-ai-agent/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
   }
 ]
