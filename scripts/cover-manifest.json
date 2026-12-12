@@ -2494,5 +2494,29 @@
   {
     "path": "assets/news/runlayer-goi-90-trieu-usd-bao-mat-ai-agent/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/openai-ra-gpt-6-3-astra-re-bang-mot-phan-muoi-fable/cover.webp",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628"
+  },
+  {
+    "path": "assets/news/tom-brown-anthropic-tang-co-phieu-20-trieu-tre-em-my/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842"
+  },
+  {
+    "path": "assets/news/karman-industries-goi-320-trieu-usd-lam-mat-data-center/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/meta-chan-agent-ai-tren-whatsapp-instinct-tu-ra-app/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/threads-ra-threads-friends-dang-bai-cho-50-ban-than/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/02/threads-finger-GettyImages-2232887912.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/spacex-xay-tuong-20-met-quanh-data-center-colossus/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800"
   }
 ]
