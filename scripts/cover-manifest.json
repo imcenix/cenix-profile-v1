@@ -2566,5 +2566,33 @@
   {
     "path": "assets/news/pioneer-works-xin-loi-vi-tiec-palantir/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2020/09/palantir-glitch1.jpg?resize=1200,674"
+  },
+  {
+    "path": "assets/news/openai-skydive-dieu-khien-may-tinh-bang-giong-noi/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
+  },
+  {
+    "path": "assets/news/google-gemini-agent-dau-muse-instinct/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+  },
+  {
+    "path": "assets/news/perplexity-dinh-gia-35-ty-usd-nvidia/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/oracle-du-von-den-2030-ban-lai-gpu-microsoft/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/apple-hoan-siri-recap-siri-ai-tieng-viet/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/kodiak-xe-tai-khong-nguoi-lai-cho-hang-ikea/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/disney-plus-dua-video-tiktok-vao-verts/cover.png",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675"
   }
 ]
