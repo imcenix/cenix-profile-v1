@@ -2630,5 +2630,33 @@
   {
     "path": "assets/news/freebuff-quang-cao-nuoi-cong-cu-ai-mien-phi/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900"
+  },
+  {
+    "path": "assets/news/adobe-cho-tat-ai-tao-sinh-trong-photoshop-lightroom/cover.jpeg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
+  },
+  {
+    "path": "assets/news/apple-vision-pro-nhan-vien-ban-le-noi-san-pham-da-chet/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200"
+  },
+  {
+    "path": "assets/news/meta-muse-tao-anh-va-video-mua-le-hoi/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+  },
+  {
+    "path": "assets/news/cuu-nha-nghien-cuu-to-openai-anthropic-noi-long-an-toan/cover.jpeg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+  },
+  {
+    "path": "assets/news/google-cho-truong-hoc-tat-ai-trong-search-sau-an-phat-ftc/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/cyera-goi-1-ty-usd-bao-mat-ai-agent/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/ramp-goi-3-ty-usd-dinh-gia-78-ty/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
   }
 ]
