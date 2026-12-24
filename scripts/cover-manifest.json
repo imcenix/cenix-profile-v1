@@ -2846,5 +2846,41 @@
   {
     "path": "assets/news/an-do-bi-de-nghi-chan-muse-tren-whatsapp/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
+  },
+  {
+    "path": "assets/news/sam-altman-de-xuat-co-quan-lien-bang-quan-ly-ai/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+  },
+  {
+    "path": "assets/news/metr-cong-bo-bao-cao-agent-ben-trong-anthropic/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/tesla-giao-cybercab-dau-tien-cho-khach-ca-nhan/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856"
+  },
+  {
+    "path": "assets/news/cloudflare-cuoc-goi-ung-cuu-tang-3000-phan-tram/cover.jpeg",
+    "url": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/palo-alto-networks-mua-terra-security/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/ben-trong-nha-may-lucid-lam-robotaxi-cho-uber/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/ai-agent-hoi-ve-y-thuc-cua-chinh-minh/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/nam-2026-logo-lui-ve-hang-ghe-sau/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/mhFF2CSZWxpDk7KFxjEr44-2560-80.jpg"
+  },
+  {
+    "path": "assets/news/openai-ngung-ho-tro-mac-intel-chatgpt-codex/cover.webp",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?resize=1200,628"
   }
 ]
