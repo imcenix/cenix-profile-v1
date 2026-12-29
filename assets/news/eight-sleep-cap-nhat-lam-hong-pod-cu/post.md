@@ -1,5 +1,5 @@
 ---
-title: "Eight Sleep tung bản cập nhật làm "chết" Pod đời cũ — nệm thông minh thì có, nhưng bấm cập nhật cũng phải hồi hộp"
+title: "Eight Sleep tung bản cập nhật làm “chết” Pod đời cũ — nệm thông minh thì có, nhưng bấm cập nhật cũng phải hồi hộp"
 slug: eight-sleep-cap-nhat-lam-hong-pod-cu
 category: cong-nghe
 date: 2026-12-02
