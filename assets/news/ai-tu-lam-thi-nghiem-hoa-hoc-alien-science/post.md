@@ -1,5 +1,5 @@
 ---
-title: "AI tự nghĩ ý tưởng, tự lên 384 thí nghiệm hóa học trong 30 phút — nhà sáng lập nói đây là lối vào "khoa học ngoài hành tinh""
+title: "AI tự nghĩ ý tưởng, tự lên 384 thí nghiệm hóa học trong 30 phút — nhà sáng lập nói đây là lối vào “khoa học ngoài hành tinh”"
 slug: ai-tu-lam-thi-nghiem-hoa-hoc-alien-science
 category: xu-huong
 date: 2026-12-02
