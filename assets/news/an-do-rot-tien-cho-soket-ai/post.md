@@ -1,5 +1,5 @@
 ---
-title: "Chính phủ Ấn Độ dẫn vòng 27 triệu USD cho Soket AI — quỹ đầu tư chê "chọn sai cuộc chơi", nhà nước thì không"
+title: "Chính phủ Ấn Độ dẫn vòng 27 triệu USD cho Soket AI — quỹ đầu tư chê “chọn sai cuộc chơi”, nhà nước thì không"
 slug: an-do-rot-tien-cho-soket-ai
 category: ai
 date: 2026-12-02
