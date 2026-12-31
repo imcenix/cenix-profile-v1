@@ -3018,5 +3018,33 @@
   {
     "path": "assets/news/apple-xac-nhan-tuoi-tai-khoan-moi-california/cover.jpg",
     "url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "path": "assets/news/tong-ket-tan-cong-mang-te-nhat-2026/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712"
+  },
+  {
+    "path": "assets/news/tat-popup-gemini-google-docs/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/dia-nhiet-dinh-hinh-luoi-dien-2027/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675"
+  },
+  {
+    "path": "assets/news/kalshi-bat-loi-nguoi-choi-nho-le/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/ios-27-4-camera-control-don-gian-hoa/cover.jpg",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "path": "assets/news/imessage-nsa-ma-hoa-hau-luong-tu-p256/cover.jpg",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "path": "assets/news/nvidia-nhung-vu-dau-tu-startup-lon-nhat/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
   }
 ]
