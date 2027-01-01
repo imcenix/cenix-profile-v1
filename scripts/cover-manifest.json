@@ -3046,5 +3046,33 @@
   {
     "path": "assets/news/nvidia-nhung-vu-dau-tu-startup-lon-nhat/cover.jpg",
     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+  },
+  {
+    "path": "assets/news/grok-5-beta-nhanh-hon-60-phan-tram/cover.png",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?resize=1200,628"
+  },
+  {
+    "path": "assets/news/ai-tim-ra-toan-hoc-la-ca-voi-chuyen-gia/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
+  },
+  {
+    "path": "assets/news/my-gan-190-ky-lan-moi-nam-2026/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801"
+  },
+  {
+    "path": "assets/news/faa-nhan-quyen-mua-10-phan-tram-air-space-intelligence/cover.jpg",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800"
+  },
+  {
+    "path": "assets/news/disney-go-app-star-wars-sau-11-nam/cover.webp",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/star-wars-app.webp?resize=1200,628"
+  },
+  {
+    "path": "assets/news/apple-wallet-chia-khoa-xe-chevrolet-gmc/cover.jpg",
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "path": "assets/news/ai-dao-nhai-thiet-ke-nam-2026/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1000-80.jpg"
   }
 ]
